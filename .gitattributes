@@ -1,0 +1,9 @@
+package-lock.json linguist-generated
+src/web/package-lock.json linguist-generated
+db.json linguist-generated
+undo.db linguist-generated
+*.exe linguist-generated
+
+src/core/* linguist-vendored=false
+src/web/src/* linguist-vendored=false
+src/api/* linguist-vendored=false
